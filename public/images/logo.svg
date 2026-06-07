@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="400" height="200">
+  <!-- Steam lines -->
+  <path d="M185 45 Q187 30 190 20" stroke="#DC2626" fill="none" stroke-width="3" stroke-linecap="round"/>
+  <path d="M200 42 Q202 25 200 15" stroke="#DC2626" fill="none" stroke-width="3" stroke-linecap="round"/>
+  <path d="M215 45 Q213 30 210 20" stroke="#DC2626" fill="none" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Cloche dome -->
+  <path d="M160 90 Q160 50 200 48 Q240 50 240 90" stroke="#DC2626" fill="#DC2626" stroke-width="3"/>
+  
+  <!-- Cloche handle -->
+  <circle cx="200" cy="48" r="5" fill="#DC2626"/>
+  
+  <!-- Cloche base line -->
+  <line x1="155" y1="92" x2="245" y2="92" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+  
+  <!-- AL-RAHIM text -->
+  <text x="200" y="140" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="48" font-weight="900" fill="#DC2626" letter-spacing="2">AL-RAHIM</text>
+  
+  <!-- BIRIYANI text -->
+  <text x="200" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#1a1a1a" letter-spacing="8">BIRIYANI</text>
+</svg>
